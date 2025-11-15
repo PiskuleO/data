@@ -1,0 +1,113 @@
+{
+  "skolni_rok": "2024/2025",
+  "trida": "AIT2023",
+  "pocet_studentu": 5,
+  "studenti": [
+    {
+      "id": 1,
+      "jmeno": "Jan",
+      "prijmeni": "Novák",
+      "vek": 20,
+      "email": "jan.novak@student.cz",
+      "znamky": {
+        "programovani": 1,
+        "databaze": 2,
+        "testovani": 1,
+        "sitove_technologie": 2
+      },
+      "aktivni": true,
+      "projekty": ["Kalkulačka", "Databázový systém"]
+    },
+    {
+      "id": 2,
+      "jmeno": "Eva",
+      "prijmeni": "Svobodová",
+      "vek": 21,
+      "email": "eva.svobodova@student.cz",
+      "znamky": {
+        "programovani": 1,
+        "databaze": 1,
+        "testovani": 2,
+        "sitove_technologie": 1
+      },
+      "aktivni": true,
+      "projekty": ["Webová aplikace", "API Server", "Unit testy"]
+    },
+    {
+      "id": 3,
+      "jmeno": "Petr",
+      "prijmeni": "Dvořák",
+      "vek": 19,
+      "email": "petr.dvorak@student.cz",
+      "znamky": {
+        "programovani": 2,
+        "databaze": 2,
+        "testovani": 1,
+        "sitove_technologie": 3
+      },
+      "aktivni": true,
+      "projekty": ["Data analyzátor"]
+    },
+    {
+      "id": 4,
+      "jmeno": "Marie",
+      "prijmeni": "Černá",
+      "vek": 22,
+      "email": "marie.cerna@student.cz",
+      "znamky": {
+        "programovani": 1,
+        "databaze": 1,
+        "testovani": 1,
+        "sitove_technologie": 1
+      },
+      "aktivni": false,
+      "projekty": ["Mobilní aplikace", "IoT projekt", "Blockchain demo"]
+    },
+    {
+      "id": 5,
+      "jmeno": "Tomáš",
+      "prijmeni": "Procházka",
+      "vek": 20,
+      "email": "tomas.prochazka@student.cz",
+      "znamky": {
+        "programovani": 2,
+        "databaze": 3,
+        "testovani": 2,
+        "sitove_technologie": 2
+      },
+      "aktivni": true,
+      "projekty": ["Herní engine", "Chat aplikace"]
+    }
+  ],
+  "predmety": [
+    {
+      "kod": "PRG101",
+      "nazev": "Programování",
+      "vyucujici": "Ing. Svoboda",
+      "hodiny_tydne": 4
+    },
+    {
+      "kod": "DB201",
+      "nazev": "Databázové systémy",
+      "vyucujici": "Mgr. Nováková",
+      "hodiny_tydne": 3
+    },
+    {
+      "kod": "TEST301",
+      "nazev": "Testování software",
+      "vyucujici": "Bc. Dvořák",
+      "hodiny_tydne": 2
+    },
+    {
+      "kod": "NET401",
+      "nazev": "Síťové technologie",
+      "vyucujici": "Ing. Černý, Ph.D.",
+      "hodiny_tydne": 3
+    }
+  ],
+  "metadata": {
+    "vytvoreno": "2025-11-15",
+    "verze": "1.0",
+    "autor": "Piskule"
+  }
+}
